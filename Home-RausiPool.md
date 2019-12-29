@@ -2,7 +2,7 @@
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPool.PNG)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
-RausiPool - Cardano staking Pool.
+**RausiPool - Cardano staking Pool**
 * Tax 6%. No fixed fee
 * Always online! automated and monitored stakepool. 
 * Active development
@@ -12,7 +12,7 @@ RausiPool - Cardano staking Pool.
 You can delegate to this Cardano stake pool from Daedalus wallet with the following ticker: RAUSI<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
 
-*Your funds are safe!*<br>
+**Your funds are safe!**<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
 
 1. If you want receive latest updates then submit your email --> <br>
