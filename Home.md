@@ -4,7 +4,7 @@
 
 **RausiPool - Cardano staking Pool**
 * Tax 6%. No fixed fee
-* Always online! automated and monitored stakepool. 
+* Automated and monitored stakepool. 
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * No cloud servers or VPS providers used.
