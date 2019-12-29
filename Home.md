@@ -26,5 +26,5 @@ _Pool Sticker: RAUSI_<br>
 _Pool ID: 3a62d9d900575d4d33f22800c1ea54065d4543f79c55e6e0dbcef9acf1545de5_
 
 ***
-[Twitter:@RausiP]()<br>
+[Twitter:@RausiP](https://twitter.com/RausiP)<br>
 [Telegram:@RausiPool](https://t.me/RausiPool)<br>
