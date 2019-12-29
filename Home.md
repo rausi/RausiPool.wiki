@@ -6,12 +6,12 @@ RausiPool - Cardano staking Pool.
 * Always online! automated and monitored stakepool. 
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
-** No cloud servers or VPS providers used.
+* No cloud servers or VPS providers used.
 
 You can delegate to this Cardano stake pool from Daedalus wallet with the following ticker: RAUSI<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
 
-Your funds are safe!<br>
+*Your funds are safe!*<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
 
 1. If you want receive latest updates then submit your email --> <br>
