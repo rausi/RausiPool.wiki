@@ -9,7 +9,7 @@
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * No cloud servers or VPS providers used.
 
-You can delegate to this Cardano stake pool from Daedalus wallet with the following ticker: RAUSI<br>
+You can delegate to this Cardano stake pool from Daedalus or Yoroi wallets with the following ticker: RAUSI<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
 
 **Your funds are safe!**<br>
