@@ -2,14 +2,20 @@
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPool.PNG)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
-**RausiPool - Cardano staking Pool**
+**RausiPool | RAUSI - Cardano staking Pool**
 * Tax 6%. No fixed fee
 * Automated and monitored stakepool. 
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * No cloud servers or VPS providers used.
 
-You can delegate to this Cardano stake pool from Daedalus or Yoroi wallets with the following ticker: RAUSI<br>
+**RausiPool Low Tax | LOW - Cardano staking Pool**
+* Tax only 1%. No fixed fee
+* Active development
+* Own server (Ubuntu 18.04.3 LTS), Location Finland
+* No cloud servers or VPS providers used.
+
+You can delegate to both Cardano stake pools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
 
 **Your funds are safe!**<br>
