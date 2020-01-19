@@ -1,5 +1,5 @@
 # Welcome to the RausiPool information wiki!
-![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPool.PNG)
+![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 
 **RausiPool | RAUSI - Cardano staking Pool**
