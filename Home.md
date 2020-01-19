@@ -7,12 +7,15 @@
 * Automated and monitored stakepool. 
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
+* Settings: 512 connections, 4 Processor cores, 
 * No cloud servers or VPS providers used.
 
 **RausiPool Low Tax | LOW - Cardano staking Pool**
 * Tax only 1%. No fixed fee
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
+* This pool running smaller resources and priority than my other pool
+* Settings: 128 connections, 1 processor core
 * No cloud servers or VPS providers used.
 
 You can delegate to both Cardano stake pools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
@@ -26,11 +29,18 @@ You delegate staking from your wallet to the pool of your choice. The funds NEVE
 --> to email:rausi@protonmail.com
 
 ***
-****Pool info for Incentivized Testnet phase of Cardano****<br>
+****Pool info RAUSI****<br>
 Pool Name: RausiPool<br>
 _Pool Sticker: RAUSI_<br>
 _Pool ID: 3a62d9d900575d4d33f22800c1ea54065d4543f79c55e6e0dbcef9acf1545de5_
 
 ***
+****Pool info LOW****<br>
+Pool Name: RausiPool Low tax (old name:_LowFeeStake)<br>
+_Pool Sticker: LOW_<br>
+_Pool ID: 4d193ecd7c52772c8d4cd2a316586b3a8241f42bc5d7476038a967b260ec54ab_
+
+***
+
 [Twitter:@RausiP](https://twitter.com/RausiP)<br>
 [Telegram:@RausiPool](https://t.me/RausiPool)<br>
