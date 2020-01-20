@@ -1,32 +1,37 @@
 # Welcome to the RausiPool information wiki!
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
-
+***
 **RausiPool | RAUSI - Cardano staking Pool**
 * Tax 6%. No fixed fee
-* Automated and monitored stakepool. 
+* Automated and monitored stakepool 
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
-* Settings: 512 connections, 4 Processor cores, 
+* Settings: 512 connections, 4 processor cores, 
 * No cloud servers or VPS providers used.
 
 **RausiPool Low Tax | LOW - Cardano staking Pool**
 * Tax only 1%. No fixed fee
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
-* This pool running smaller resources and priority than my other pool
+* This pool running smaller resources and priority than my other pool RAUSI
 * Settings: 128 connections, 1 processor core
 * No cloud servers or VPS providers used.
-
-You can delegate to both Cardano stake pools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
+***
+You can delegate to both RausiPools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
 [Delegation Guide](https://staking.cardano.org/en/delegation/)
 
 **Your funds are safe!**<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
 
+**Why Tax!**<br>
+* Running stake pool needs some work and time. Pool monitoring is needed and also development for monitoring scripts
+* Net connection and electricity takes some money
+* Hardware for running pool needs to be up and running 24/7 and there is always risk that some spare parts are needed e.g new SSD disk, new power supply, new network adapter etc. 
+***
 1. If you want receive latest updates then submit your email --> <br>
 2. If have a any questions send those --> <br> 
---> to email:rausi@protonmail.com
+--> to rausi@protonmail.com
 
 ***
 ****Pool info RAUSI****<br>
@@ -36,7 +41,7 @@ _Pool ID: 3a62d9d900575d4d33f22800c1ea54065d4543f79c55e6e0dbcef9acf1545de5_
 
 ***
 ****Pool info LOW****<br>
-Pool Name: RausiPool Low tax (old name:_LowFeeStake)<br>
+Pool Name: RausiPool Low Tax (old name:_LowFeeStake)<br>
 _Pool Sticker: LOW_<br>
 _Pool ID: 4d193ecd7c52772c8d4cd2a316586b3a8241f42bc5d7476038a967b260ec54ab_
 
