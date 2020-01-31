@@ -1,7 +1,11 @@
-# Welcome to the RausiPool information wiki!
+# Welcome to the RausiPool🥰 information wiki!
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 ***
+RausiPools🥰 are now visible in [Cardano PoolTool](https://pooltool.io/)<br>
+Pools are reporting block height statuses so you can see that the pools are up and running
+***
+
 **RausiPool | RAUSI - Cardano staking Pool**
 * Tax 6%. No fixed fee
 * Automated and monitored stakepool 
