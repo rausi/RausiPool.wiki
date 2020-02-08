@@ -2,7 +2,6 @@
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 ***
-## NOTE! update 08.02.2020 RausiPool Low Tax back in sync!!
 RausiPools🥰 are now visible in [Cardano PoolTool](https://pooltool.io/)<br>
 Pools are reporting block height statuses so you can see that the pools are up and running
 ***
