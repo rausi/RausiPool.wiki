@@ -19,7 +19,7 @@ Pools are reporting block height statuses so you can see that the pools are up a
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * This pool running smaller resources and priority than my other pool RAUSI
-* Settings: max.128 connections, 1-2 processor cores
+* Settings: max.256 connections, 1-2 processor cores
 * No cloud servers or VPS providers used.
 ***
 You can delegate to both RausiPools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
