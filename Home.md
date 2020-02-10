@@ -12,6 +12,7 @@ Pools are reporting block height statuses so you can see that the pools are up a
 * Active development
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * Settings: max.512 connections, 2-4 processor cores 
+   * Current setup: 2 cores, 512 connections
 * No cloud servers or VPS providers used.
 
 **RausiPool Low Tax | LOW - Cardano staking Pool**
@@ -20,6 +21,7 @@ Pools are reporting block height statuses so you can see that the pools are up a
 * Own server (Ubuntu 18.04.3 LTS), Location Finland
 * This pool running smaller resources and priority than my other pool RAUSI
 * Settings: max.256 connections, 1-2 processor cores
+   * Current setup: 1 core, 256 connections
 * No cloud servers or VPS providers used.
 ***
 You can delegate to both RausiPools from Daedalus or Yoroi wallets with the following ticker: RAUSI or LOW<br>
