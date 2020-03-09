@@ -5,7 +5,7 @@
 RausiPools🥰 are now visible in [Cardano PoolTool](https://pooltool.io/)<br>
 Pools are reporting block height statuses so you can see that the pools are up and running
 ***
-**Testnet update 07.03.2020:** Currently RausiPool Low Tax | LOW running higher settings because of bigger stake amount from delegators. Settings are 3 processor cores and 512 connections 
+**Testnet update 09.03.2020:** Currently RausiPool Low Tax | LOW running higher settings because of bigger stake amount from delegators. Settings are 2 processor cores and 512 connections 
 ***
 
 **RausiPool | RAUSI - Cardano staking Pool**
