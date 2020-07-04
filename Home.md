@@ -11,7 +11,7 @@ Pools are reporting block height statuses so you can see that the pools are up a
 * _to be added soon_
 ***
 **Incentivized Testnet RausiPools**
-
+[ITN](https://github.com/rausi/RausiPool/wiki/ITN)
 **RausiPool | RAUSI - Cardano staking Pool**
 * Tax 6%. No fixed fee
 * Automated and monitored stakepool 
