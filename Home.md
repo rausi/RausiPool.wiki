@@ -3,8 +3,6 @@
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
 ## NOTE! The Rewards phase of the ITN has now come to an end (no more rewards). You'll be able to reclaim your rewards closer to Shelley mainnet deployment in July/August. Thanks for your support. Please follow IOHK's social media channels for further updates and all the latest developments on the rollout of Shelley
 ***
-RausiPools🥰 are visible in [Cardano PoolTool](https://pooltool.io/)<br>
-Pools are reporting block height statuses so you can see that the pools are up and running<br>
 **NOTE!! Incentivized Testnet RausiPools are currently under maintenance**
 ***
 **Mainnet RausiPools**
@@ -12,7 +10,6 @@ Pools are reporting block height statuses so you can see that the pools are up a
 ***
 [Incentivized Testnet RausiPools](https://github.com/rausi/RausiPool/wiki/ITN)
 ***
-
 **Your funds are safe!**<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
 
