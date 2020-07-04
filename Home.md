@@ -1,9 +1,11 @@
 # Welcome to the RausiPool🥰 information wiki!
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
 ## Current phase is TESTNET: [Incentivized Testnet phase of Cardano](https://staking.cardano.org/)
+## NOTE! The Rewards phase of the ITN has now come to an end (no more rewards). You'll be able to reclaim your rewards closer to Shelley mainnet deployment in July/August. Thanks for your support. Please follow IOHK's social media channels for further updates and all the latest developments on the rollout of Shelley
 ***
-RausiPools🥰 are now visible in [Cardano PoolTool](https://pooltool.io/)<br>
-Pools are reporting block height statuses so you can see that the pools are up and running
+RausiPools🥰 are visible in [Cardano PoolTool](https://pooltool.io/)<br>
+Pools are reporting block height statuses so you can see that the pools are up and running<br>
+**NOTE!! Incentivized Testnet RausiPools are currently under maintenance**
 ***
 
 **RausiPool | RAUSI - Cardano staking Pool**
