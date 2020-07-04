@@ -7,6 +7,9 @@ RausiPools🥰 are visible in [Cardano PoolTool](https://pooltool.io/)<br>
 Pools are reporting block height statuses so you can see that the pools are up and running<br>
 **NOTE!! Incentivized Testnet RausiPools are currently under maintenance**
 ***
+**Mainnet RausiPools**
+* _to be added soon_
+***
 **Incentivized Testnet RausiPools**
 
 **RausiPool | RAUSI - Cardano staking Pool**
