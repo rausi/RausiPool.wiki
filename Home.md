@@ -8,7 +8,7 @@
 **Mainnet RausiPools**
 * _to be added soon:_ estimate is beginning of august (before 18th of august)
 ***
-[Incentivized Testnet RausiPools](https://github.com/rausi/RausiPool/wiki/ITN)
+[Incentivized Testnet RausiPools](https://github.com/rausi/RausiPool/wiki/Incentivized-Testnet-RausiPools)
 ***
 **Your funds are safe!**<br>
 You delegate staking from your wallet to the pool of your choice. The funds NEVER leave your wallet and you can spend or transfer them at any time.
