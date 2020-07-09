@@ -1,5 +1,5 @@
 # Welcome to the RausiPool🥰 information wiki!
-![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew.png)
+![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew2.png)
 ## Current phase is The Shelley Public testnet: [Shelley testnet phase of Cardano](https://testnets.cardano.org/en/shelley/overview/)
 ## NOTE! The Rewards phase of the Incentivized Testnet (ITN) has now come to an end (no more rewards). You'll be able to reclaim your rewards closer to Shelley mainnet deployment in July/August. Thanks for your support. Please follow IOHK's social media channels for further updates and all the latest developments on the rollout of Shelley
 ***
