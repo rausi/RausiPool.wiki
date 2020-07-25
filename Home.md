@@ -1,4 +1,4 @@
-# [ Click NEW web page for RausiPool | https://rausipool.fi/ ](https://rausipool.fi/)
+# [ Click NEW web page for RausiPool 🥰 https://rausipool.fi/ 🥰](https://rausipool.fi/)
 # Welcome to the RausiPool🥰 information wiki!
 ## &#x1F49A;RausiPool | Stable and reliability operation 24/7 | Finland, Europe&#x1F49A;
 ![Distribution](https://github.com/rausi/RausiPool/blob/master/RausiPoolNew2.png)
